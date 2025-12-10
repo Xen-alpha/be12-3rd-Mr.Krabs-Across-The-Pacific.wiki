@@ -1,4 +1,4 @@
-더 많은 내용은 [여기로 가세요](https://github.com/beyond-sw-camp/be12-3rd-Mr.Krabs-Across-The-Pacific/wiki)
+더 많은 내용은 [https://github.com/beyond-sw-camp/be12-3rd-Mr.Krabs-Across-The-Pacific/wiki 여기로]
 
 == 설치법 ==
 === 메인 백엔드 빌드 ===
