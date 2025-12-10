@@ -1,0 +1,1 @@
+[여기로 가세요](https://github.com/beyond-sw-camp/be12-3rd-Mr.Krabs-Across-The-Pacific/wiki)
